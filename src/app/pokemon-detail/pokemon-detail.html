@@ -1,0 +1,19 @@
+<div class="pokemon-detail">
+    <button (click)="goBack()">← Back to Pokemon List</button>
+
+    @if (loading()) {
+    <p class="loading">Loading Pokemon article...</p>
+    } @else if (pokemon()) {
+    <article class="detail-card">
+        <h1>{{ pokemon()!.name | titlecase }}</h1>
+        <img [src]="pokemon()!.sprites.front_default" [alt]="pokemon()!.name" />
+        <p><strong>Types:</strong> {{ pokemon()!.types.map(t => t.type.name).join(', ') }}</p>
+        <p><strong>Height:</strong> {{ pokemon()!.height }} decimeters</p>
+        <p><strong>Weight:</strong> {{ pokemon()!.weight }} hectograms</p>
+        <p>This fascinating Pokemon species has captured the hearts of trainers worldwide. With its unique
+            characteristics and abilities, it's a wonderful addition to any Pokemon collection.</p>
+    </article>
+    } @else {
+    <p>Pokemon not found</p>
+    }
+</div>

@@ -1,0 +1,66 @@
+.pokemon-detail {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.pokemon-detail button {
+    margin-bottom: 2rem;
+    display: inline-block;
+}
+
+.detail-card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: 2px solid #fdcb6e;
+    position: relative;
+}
+
+.detail-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #fdcb6e, #e17055);
+}
+
+.detail-card h1 {
+    font-size: 2.5rem;
+    color: #e17055;
+    margin-bottom: 1rem;
+    font-family: 'Georgia', serif;
+    border-bottom: 2px solid #fdcb6e;
+    padding-bottom: 0.5rem;
+}
+
+.detail-card img {
+    max-width: 300px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    float: right;
+    margin: 0 0 1rem 1rem;
+    border: 3px solid #ffeaa7;
+}
+
+.detail-card p {
+    margin: 1rem 0;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #2d3436;
+}
+
+.detail-card strong {
+    color: #e17055;
+    font-weight: bold;
+}
+
+.detail-card::after {
+    content: '';
+    display: table;
+    clear: both;
+}

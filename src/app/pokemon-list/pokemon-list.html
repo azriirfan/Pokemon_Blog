@@ -1,0 +1,19 @@
+<div class="pokemon-list">
+    <h1>Discover Amazing Pokemon</h1>
+    <p>Welcome to our Pokemon blog! Here you'll find fascinating information about various Pokemon species. Click on any
+        Pokemon below to read their detailed profile.</p>
+
+    @if (loading()) {
+    <p class="loading">Loading Pokemon articles...</p>
+    } @else {
+    <div class="grid">
+        @for (pokemon of pokemonList(); track pokemon.name) {
+        <article class="pokemon-card" (click)="viewDetail(pokemon)">
+            <h3>{{ pokemon.name | titlecase }}</h3>
+            <p>Learn more about this fascinating Pokemon species, including its types, abilities, and characteristics.
+            </p>
+        </article>
+        }
+    </div>
+    }
+</div>
